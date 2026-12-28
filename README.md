@@ -38,6 +38,7 @@
 | ![展位底图切换](docs/screenshots/03-background-booth.png) | 同一方案切换为活动展位底图，物件布局保持不变 |
 | ![保存后的方案列表](docs/screenshots/04-plan-list.png) | 首页方案列表，显示方案名与物件数，可打开或删除 |
 | ![退出重启后恢复](docs/screenshots/05-restart-restore.png) | 退出应用重新进入，方案位置与样式完整恢复 |
+| ![空物件列表提示](docs/screenshots/06-empty-items-warning.png) | 未摆放任何物件直接保存时，拦截并提示至少摆放一件物件 |
 
 ## 演示录屏
 完整操作流程录屏：新建方案 → 添加物件 → 拖动/缩放/旋转 → 重叠提示 → 保存 → 退出重启恢复。
